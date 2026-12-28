@@ -7,12 +7,12 @@ I'm an engineering student at Modern Academy Maadi in Cairo, Egypt. I build mach
 
 ## Graduation project
 
-<a href="https://github.com/yousif-mohamed1/NAJDA-Grad_project-"><img src="assets/najda.svg" width="100%" alt="NAJDA, an emergency dispatch platform that takes a report from the citizen to the hospital, in Arabic and English"></a>
+<a href="https://www.najda.tech/"><img src="assets/najda.svg" width="100%" alt="NAJDA, an emergency dispatch platform that takes a report from the citizen to the hospital, in Arabic and English"></a>
 
 <p align="center">
-  <a href="https://github.com/yousif-mohamed1/NAJDA-Grad_project-"><img src="assets/btn-project.svg" height="48" alt="View the project"></a>
+  <a href="https://www.najda.tech/"><img src="assets/btn-visit.svg" height="48" alt="Visit najda.tech"></a>
+  <a href="https://github.com/yousif-mohamed1/NAJDA-Grad_project-"><img src="assets/btn-code.svg" height="48" alt="View the code"></a>
   <a href="https://github.com/yousif-mohamed1/emergency-LLM"><img src="assets/btn-triage.svg" height="48" alt="See the AI triage"></a>
-  <a href="https://www.najda.tech"><img src="assets/btn-site.svg" height="48" alt="Visit najda.tech"></a>
 </p>
 
 - **Live tracking:** units appear on a map with real driving routes, and every screen updates as the incident changes
