@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 590" role="img" aria-labelledby="t d">
+<title id="t">NAJDA, graduation project</title>
+<desc id="d">An emergency dispatch platform. A sample report is read and given a suggested urgency for each service, then the incident moves from citizen to dispatcher, crew and hospital.</desc>
+<style>
+text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
+.van{transform:translateX(265px);animation:drive 12s ease-in-out infinite}
+.road{transform-origin:150px 0;transform:scaleX(.3333);animation:grow 12s ease-in-out infinite}
+.scan{opacity:0;animation:scan 12s ease-in-out infinite}
+.pulse{animation:pulse 2s ease-in-out infinite}
+@keyframes drive{0%,8%{transform:translateX(0)}28%,36%{transform:translateX(265px)}56%,64%{transform:translateX(530px)}84%,100%{transform:translateX(795px)}}
+@keyframes grow{0%,8%{transform:scaleX(0)}28%,36%{transform:scaleX(.3333)}56%,64%{transform:scaleX(.6667)}84%,100%{transform:scaleX(1)}}
+@keyframes scan{0%{opacity:0;transform:translateY(0)}4%{opacity:.9}18%{opacity:.9;transform:translateY(84px)}22%,100%{opacity:0;transform:translateY(84px)}}
+@keyframes pulse{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.van,.road,.scan,.pulse{animation:none}}
+</style>
+<defs><clipPath id="c"><rect width="1100" height="590" rx="24"/></clipPath></defs>
+<g clip-path="url(#c)">
+<rect width="1100" height="590" fill="#5B3DF5"/>
+<circle cx="1010" cy="60" r="250" fill="#6D52FA"/><circle cx="1010" cy="60" r="150" fill="#7F67FC"/>
+<rect y="395" width="1100" height="195" fill="#120D26"/>
+<text x="54" y="78" font-size="25" font-weight="600" fill="#E8FF47">Graduation project</text>
+<text x="48" y="188" font-size="118" font-weight="900" letter-spacing="-2" fill="#fff">NAJDA</text>
+<g font-size="26" fill="#fff"><text x="54" y="246">An emergency dispatch platform</text><text x="54" y="283">that takes a report from the citizen</text><text x="54" y="320">to the hospital, in Arabic and English.</text></g>
+<g>
+<rect x="575" y="42" width="471" height="312" rx="20" fill="#120D26"/>
+<circle class="pulse" cx="606" cy="75" r="7" fill="#E8FF47"/>
+<text x="624" y="82" font-size="20" font-weight="600" fill="#CFC6FF">Incoming report</text>
+<rect x="599" y="100" width="423" height="92" rx="12" fill="#241B47"/>
+<g font-size="20" fill="#fff"><text x="617" y="137">“The machine severed a finger</text><text x="617" y="168">and the hand is still trapped.”</text></g>
+<rect class="scan" x="599" y="102" width="423" height="4" rx="2" fill="#E8FF47"/>
+<text x="599" y="225" font-size="18" fill="#CFC6FF">Suggested urgency</text>
+<g font-size="20" font-weight="600"><g fill="#fff"><text x="599" y="262">Ambulance</text><text x="599" y="297">Fire / rescue</text><text x="599" y="332">Police</text></g>
+<g><rect x="745" y="250" width="190" height="10" rx="5" fill="#FF6FB5"/><rect x="745" y="285" width="190" height="10" rx="5" fill="#FF6FB5"/><rect x="745" y="320" width="190" height="10" rx="5" fill="#33285F"/></g>
+<g text-anchor="end"><text x="1022" y="262" fill="#FF8FC6">HIGH</text><text x="1022" y="297" fill="#FF8FC6">HIGH</text><text x="1022" y="332" fill="#A99CE8">NONE</text></g></g>
+</g>
+<rect x="150" y="457" width="795" height="6" fill="#3A2E6B"/>
+<rect class="road" x="150" y="457" width="795" height="6" fill="#E8FF47"/>
+<g fill="#120D26" stroke="#E8FF47" stroke-width="5"><circle cx="150" cy="460" r="12"/><circle cx="415" cy="460" r="12"/><circle cx="680" cy="460" r="12"/><circle cx="945" cy="460" r="12"/></g>
+<g class="van"><g transform="translate(116 419)">
+<rect x="14" y="0" width="12" height="7" rx="2" fill="#FF6FB5"/>
+<path d="M4 6h38a4 4 0 0 1 4 4v4h9a5 5 0 0 1 4 2l8 11a5 5 0 0 1 1 3v13a4 4 0 0 1-4 4H4a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4z" fill="#fff"/>
+<path d="M50 19h5l7 10H50z" fill="#120D26"/><path d="M19 15h7v6h6v7h-6v6h-7v-6h-6v-7h6z" fill="#5B3DF5"/>
+<g fill="#120D26" stroke="#fff" stroke-width="3"><circle cx="16" cy="47" r="7"/><circle cx="52" cy="47" r="7"/></g></g></g>
+<g text-anchor="middle"><g font-size="25" font-weight="700" fill="#fff"><text x="150" y="518">Citizen</text><text x="415" y="518">Dispatcher</text><text x="680" y="518">Crew</text><text x="945" y="518">Hospital</text></g>
+<g font-size="21" fill="#CFC6FF"><text x="150" y="548">reports</text><text x="415" y="548">assigns</text><text x="680" y="548">responds</text><text x="945" y="548">receives</text></g></g>
+</g></svg>

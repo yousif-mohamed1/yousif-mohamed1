@@ -5,6 +5,23 @@ I'm an engineering student at Modern Academy Maadi in Cairo, Egypt. I build mach
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/yousif-mohmed-sushi/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge)](https://yousif-mohamed1.github.io/protfolio/)
 
+## Graduation project
+
+<a href="https://github.com/yousif-mohamed1/NAJDA-Grad_project-"><img src="assets/najda.svg" width="100%" alt="NAJDA, an emergency dispatch platform that takes a report from the citizen to the hospital, in Arabic and English"></a>
+
+<p align="center">
+  <a href="https://github.com/yousif-mohamed1/NAJDA-Grad_project-"><img src="assets/btn-project.svg" height="48" alt="View the project"></a>
+  <a href="https://github.com/yousif-mohamed1/emergency-LLM"><img src="assets/btn-triage.svg" height="48" alt="See the AI triage"></a>
+  <a href="https://www.najda.tech"><img src="assets/btn-site.svg" height="48" alt="Visit najda.tech"></a>
+</p>
+
+- **Live tracking:** units appear on a map with real driving routes, and every screen updates as the incident changes
+- **AI suggests, people decide:** the system recommends a priority and flags possible duplicates, and a person makes the call
+- **Reads Egyptian Arabic and English:** the [triage prototype](https://github.com/yousif-mohamed1/emergency-LLM) runs a local language model and links each suggestion to the caller's own words
+- **Private by design:** chats, incident descriptions and clinical notes are encrypted, and photos and videos stay in private storage
+
+Built by a team with Next.js, Spring Boot, PostgreSQL and Firebase. It is an academic project, not a real emergency service.
+
 ## Featured projects
 
 <table>
@@ -29,11 +46,6 @@ I'm an engineering student at Modern Academy Maadi in Cairo, Egypt. I build mach
     </td>
   </tr>
 </table>
-
-### Graduation team project: NAJDA | نجدة
-
-- **[NAJDA platform](https://github.com/yousif-mohamed1/NAJDA-Grad_project-)**: emergency dispatch coordination for citizens, dispatchers, responders and hospitals, in English and Arabic. Built with Next.js, Spring Boot, PostgreSQL and Expo.
-- **[Najda triage](https://github.com/yousif-mohamed1/emergency-LLM)**: a research prototype that uses a local language model to read emergency reports in Egyptian Arabic and English, then suggests urgency levels for human review.
 
 ### More projects
 
