@@ -3,7 +3,7 @@
 I'm an engineering student at Modern Academy Maadi in Cairo, Egypt. I build machine learning projects, desktop apps and full-stack web platforms, and I like physics simulations.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/yousif-mohmed-sushi/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge)](https://yousif-mohamed1.github.io/protfolio/index%20%281%29.html)
+[![Portfolio](https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge)](https://yousif-mohamed1.github.io/protfolio/)
 
 ## Featured projects
 
